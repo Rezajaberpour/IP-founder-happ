@@ -1,0 +1,8 @@
+{
+  "name": "IP Founder",
+  "description": "Clean IP radar, adaptive CDN endpoint scanner, and F0rc3Run / Happ proxy config builder for resilient connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
